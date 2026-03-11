@@ -1,0 +1,418 @@
+*{   
+    padding: 0;   
+    margin: 0;   
+    box-sizing: border-box;  
+    font-family:'Times New Roman', Times, serif; 
+}   
+
+header {
+  background-color: #4A90E2;
+  border-bottom: 2px solid #F5A623;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0; 
+  z-index: 1000;
+  padding: 0 20px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 5%;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.logo:hover {
+    transform: scale(1.2);
+}
+
+.main-nav {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+
+.main-nav a {
+  color: #F9FAFB; 
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.main-nav a:hover {
+  color: #D4AF37; 
+  text-decoration: underline;
+}
+
+
+.readBtn,.stopBtn,.zoomin,.zoomout{
+  background: none; 
+  border: none;
+  color: #4A90E2;;
+  font-size: 16px;
+  margin: 5px;
+  padding: 5px;
+}
+
+.readBtn:hover,.stopBtn:hover,.zoomin:hover,.zoomout:hover {
+  color: #000000;
+  border-bottom: 1px solid #1F2937;
+}
+
+
+body {
+  direction: rtl;
+  text-align: right;
+  background-color: #F9F9F9; 
+}
+
+#datetime {
+  text-align: center;
+  font-size: 14px;
+  color: white; 
+  margin-top: 4px;
+  margin-bottom: 4px;
+  font-family: 'Tajawal', sans-serif;
+}
+
+footer{   
+  bottom: 0;   
+  left: 0;   
+  width: 100%;   
+  height: 50px;   
+  position: fixed;   
+  background-color: #4A90E2;
+  border-top: 2px solid #F5A623; 
+
+}   
+
+.social{   
+  display: flex;   
+  justify-content: space-between;   
+  align-items: center;   
+  padding: 15px;   
+}   
+
+.social a{   
+  margin-right: 20px;   
+  font-size: 25px;   
+  font-weight: 700;   
+  color:white;   
+}   
+
+.social p{   
+  text-align: right;   
+  font-size: 22px;   
+  margin-left: 0; 
+  color: white;  
+}   
+
+.social a:hover{   
+  transform: scale(1.4);   
+  color: #D4AF37;
+}   
+
+.main-content{ 
+  background-color: #F9FAFB; 
+  padding-top: 13rem; 
+  padding-bottom: 8rem;
+  margin-top: 20px; 
+  width: 100%;
+  display:flex;
+  justify-content:center;
+}
+
+.hotel-section{ 
+  width: 1150px; 
+  height: 25rem; 
+  display: grid; 
+  grid-template-columns: 2fr 1.5fr ; 
+  column-gap: 6rem; 
+  background-color: #FFFFFF; 
+  padding: 27px; 
+  border-radius: 15px; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+} 
+
+.hotel-text{ 
+  font-size: 20px; 
+  color: #111827; 
+  line-height: 2rem; 
+} 
+
+.dog-img img{ 
+  width: 450px; 
+  border-radius: 20%; 
+  border: 2px solid #D4AF37; 
+}
+
+/* About Page */
+
+.about-section{
+  width:1150px;
+  background:#ffffff;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.about-title{
+  font-size:28px;
+  color:#4A90E2;
+  margin-bottom:20px;
+}
+
+.about-content{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:30px;
+}
+
+.about-img img{
+  width:100%;
+  border-radius:15px;
+}
+
+
+/*Facilities Page*/
+
+.facilities-section{
+  width:1150px;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.facilities-title{
+  font-size:28px;
+  color:#4A90E2;
+  margin-bottom:20px;
+}
+
+.facilities-container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.facility-card{
+  background:#F9FAFB;
+  padding:20px;
+  border-radius:10px;
+  border:1px solid #e5e5e5;
+}
+
+.facility-card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+.facility-card h3{
+  color:#4A90E2;
+  margin-bottom:10px;
+}
+
+/*Packages Page*/
+
+.packages-section{
+  width:1150px;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.packages-title{
+  font-size:28px;
+  color:#4A90E2;
+  margin-bottom:20px;
+}
+
+.packages-container{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:20px;
+}
+
+.package-card{
+  background:#F9FAFB;
+  padding:20px;
+  border-radius:10px;
+  border:1px solid #e5e5e5;
+  text-align:center;
+}
+
+.package-card h3{
+  color:#4A90E2;
+  margin-bottom:10px;
+}
+
+.package-card ul{
+  list-style:none;
+  margin-top:10px;
+}
+
+.package-card li{
+  margin:5px 0;
+}
+
+.package-card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+/*Services Page*/
+
+.services-section{
+  width:1150px;
+  background:#ffffff;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.services-title{
+  font-size:28px;
+  color:#4A90E2;
+  margin-bottom:20px;
+}
+
+.services-container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.service-card{
+  background:#F9FAFB;
+  padding:20px;
+  border-radius:10px;
+  border:1px solid #e5e5e5;
+}
+
+.service-card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+.service-card h3{
+  color:#4A90E2;
+  margin-bottom:10px;
+}
+
+/*Contact Page*/
+
+.contact-section{
+  width:600px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-title{
+  text-align:center;
+  color:#4A90E2;
+  margin-bottom:10px;
+}
+
+.contact-text{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.form-group{
+  margin-bottom:15px;
+}
+
+.form-group label{
+  display:block;
+  margin-bottom:5px;
+}
+
+.form-group input,
+.form-group textarea{
+  width:100%;
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+
+.contact-btn{
+  width:100%;
+  padding:12px;
+  background:#4A90E2;
+  color:white;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.contact-btn:hover{
+  background:#3b7bc4;
+}
+
+/*Mobile*/
+
+@media (max-width:768px){
+
+.main-nav{
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+}
+
+.main-nav a{
+  font-size:16px;
+}
+
+.search-box{
+  width:90%;
+}
+
+.hotel-section{
+  grid-template-columns:1fr;
+  height:auto;
+  text-align:center;
+}
+
+.dog-img img{
+  width:100%;
+}
+
+.about-content{
+  grid-template-columns:1fr;
+}
+
+.facilities-container{
+  grid-template-columns:1fr;
+}
+
+.services-container{
+  grid-template-columns:1fr;
+}
+
+.packages-container{
+  grid-template-columns:1fr;
+}
+
+.contact-section{
+  width:90%;
+}
+
+}
